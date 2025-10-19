@@ -1,0 +1,33 @@
+# Node modules
+node_modules/
+
+# Expo folders
+.expo/
+.expo-shared/
+
+# Logs
+*.log
+
+# macOS files
+.DS_Store
+
+# Build outputs
+build/
+dist/
+
+# Expo web build (optional)
+web-build/
+
+# VSCode settings folder
+.vscode/
+
+# NPM debug files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Metro bundler cache
+.metro/
+
+# Misc
+*.tmp
